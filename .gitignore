@@ -3,3 +3,10 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Build artifacts & local environments
+*.bin
+*.elf
+.env
+venv/
+.venv/
